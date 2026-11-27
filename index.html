@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10263f" />
+    <meta
+      name="description"
+      content="لُقطة — سوقك القريب لبيع وشراء وتأجير كل شيء."
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="لُقطة" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>لُقطة | سوقك القريب</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" data-page="home" aria-label="لقطة، الرئيسية">
+        <span class="brand-mark" aria-hidden="true">ل</span>
+        <span>لُقطة<span class="brand-dot">.</span></span>
+      </a>
+
+      <form class="header-search" id="header-search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          id="global-search"
+          type="search"
+          placeholder="عن ماذا تبحث اليوم؟"
+          aria-label="ابحث في الإعلانات"
+        />
+        <button type="submit" class="search-submit">ابحث</button>
+      </form>
+
+      <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+        <button class="nav-link is-active" data-page="home">الرئيسية</button>
+        <button class="nav-link" data-page="listings">تصفّح الإعلانات</button>
+        <button class="nav-link" data-page="account">حسابي</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="theme-toggle" aria-label="تبديل الوضع الليلي" title="تبديل الوضع">☾</button>
+        <button id="messages-button" class="icon-button messages-button" data-action="open-messages" aria-label="الرسائل" title="الرسائل">✉<span id="message-unread-badge" class="unread-badge" hidden></span></button>
+        <button class="post-button" data-page="add"><span aria-hidden="true">＋</span> أضف إعلانك</button>
+        <button id="account-avatar" class="avatar-button" data-page="account" aria-label="حسابي">م</button>
+      </div>
+    </header>
+
+    <main id="app" class="app-shell" tabindex="-1"></main>
+
+    <nav class="mobile-nav" aria-label="التنقل">
+      <button class="mobile-nav-item is-active" data-page="home"><span>⌂</span>الرئيسية</button>
+      <button class="mobile-nav-item" data-page="listings"><span>⌕</span>تصفّح</button>
+      <button class="mobile-nav-item mobile-add" data-page="add"><span>＋</span>أضف إعلان</button>
+      <button class="mobile-nav-item" data-page="account"><span>♙</span>حسابي</button>
+    </nav>
+
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  </body>
+</html>
